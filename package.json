@@ -1,0 +1,29 @@
+{
+  "name": "devswitch",
+  "version": "0.1.0",
+  "description": "Atomically switch developer identity across Git, SSH, Vercel, Docker, Kubernetes, and browser profiles",
+  "bin": {
+    "devswitch": "./src/index.js"
+  },
+  "type": "commonjs",
+  "scripts": {
+    "test": "jest --verbose",
+    "test:watch": "jest --watch"
+  },
+  "dependencies": {
+    "commander": "^12.0.0",
+    "inquirer": "^9.0.0",
+    "keytar": "^7.9.0",
+    "ini": "^4.1.0",
+    "ssh-config": "^4.4.0",
+    "js-yaml": "^4.1.0"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": ["developer", "identity", "switch", "git", "ssh", "vercel", "docker", "kubernetes"],
+  "license": "MIT"
+}
