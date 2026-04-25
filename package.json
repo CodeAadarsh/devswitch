@@ -6,9 +6,15 @@
     "devswitch": "./src/index.js"
   },
   "type": "commonjs",
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
   "scripts": {
     "test": "jest --verbose",
-    "test:watch": "jest --watch"
+    "test:watch": "jest --watch",
+    "prepublishOnly": "npm test"
   },
   "dependencies": {
     "commander": "^12.0.0",
@@ -24,6 +30,27 @@
   "engines": {
     "node": ">=18.0.0"
   },
-  "keywords": ["developer", "identity", "switch", "git", "ssh", "vercel", "docker", "kubernetes"],
-  "license": "MIT"
+  "keywords": [
+    "developer",
+    "identity",
+    "switch",
+    "git",
+    "ssh",
+    "vercel",
+    "docker",
+    "kubernetes",
+    "profile",
+    "credentials",
+    "cli",
+    "devtools"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/CodeAadarsh/devswitch#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CodeAadarsh/devswitch.git"
+  },
+  "bugs": {
+    "url": "https://github.com/CodeAadarsh/devswitch/issues"
+  }
 }
